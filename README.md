@@ -102,4 +102,4 @@ This project is open-source and free to use.
 
 ## 👨‍💻 Author
 
-Created with ❤️ by **Your Name**
+Created with ⚡ by **dyaus0**
